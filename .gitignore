@@ -33,7 +33,7 @@ MANIFEST
 *.spec
 
 # React/Node related
-w1_frontend/node_modules/*
+*/node_modules/*
 
 # Installer logs
 pip-log.txt
